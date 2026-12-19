@@ -1,6 +1,5 @@
 
-import tkinter as tk
-from tkinter import ttk, messagebox
+
 import gspread
 import qrcode
 from PIL import Image, ImageTk
