@@ -1,4 +1,5 @@
 streamlit
 gspread
-qrcode
-datetime
+google-auth
+qrcode[pil]
+pillow
